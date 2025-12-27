@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Undangan Pernikahan</title>
+
+    <!-- FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css">
+
+</head>
+
+<body>
+<nav class="navbar">
+    <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#countdown">Hari Bahagia</a></li>
+        <li><a href="#story">Cerita Kami</a></li>
+        <li><a href="#location">Lokasi</a></li>
+        <li><a href="#rsvp">RSVP</a></li>
+        <li><a href="#gift">Amplop</a></li>
+    </ul>
+</nav>
+<script>
+window.addEventListener("scroll", () => {
+    const nav = document.querySelector(".navbar");
+    nav.classList.toggle("scrolled", window.scrollY > 80);
+});
+</script>
+
+<!-- ================= COVER ================= -->
+<!-- ================= COVER MEWAH ================= -->
+<div id="cover">
+    <div class="cover-card">
+        <span class="cover-love">❤️</span>
+        <h1 class="cover-title"> sholeh  & Aisyah</h1>
+        <p class="cover-subtitle">Undangan Pernikahan</p>
+        <p class="cover-date">05 Juni  2026</p>
+        <button id="openBtn" class="open-btn">Buka Undangan</button>
+    </div>
+</div>
+
+
+
+<!-- ================= MUSIK (SATU SAJA) ================= -->
+<audio id="bgMusic" loop>
+    <source src="DENNY CAKNAN X NDX AKA - ROPANG (Official Music Video).mp3" type="audio/mpeg">
+</audio>
+
+<!-- ================= TOMBOL MUSIK ================= -->
+<button id="musicBtn" class="music-btn">🔇 Musik Off</button>
+
+<!-- ================= HERO ================= -->
+<section id="hero" class="hero">
+    <img src="pw.png" alt="Foto Prewedding">
+    <h1> sholeh  <span class="love">❤️</span> Aisyah</h1>
+    <p class="invite-text">
+    Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i<br>
+    untuk menghadiri pernikahan kami
+</p>
+</section>
+ 
+
+
+
+<!-- ================= COUNTDOWN ================= -->
+ <section class="countdown-section" id="countdown">
+    <h2>Menuju Hari Bahagia</h2>
+
+    <div class="countdown">
+        <div class="box"><span id="days">0</span><br>Hari</div>
+        <div class="box"><span id="hours">0</span><br>Jam</div>
+        <div class="box"><span id="minutes">0</span><br>Menit</div>
+        <div class="box"><span id="seconds">0</span><br>Detik</div>
+    </div>
+</section>
+
+<!-- ================= CERITA ================= -->
+<section class="story" id="story">
+    <h2>Cerita Kami</h2>
+    <p>
+       Berawal dari sebuah pertemuan sederhana yang tidak pernah kami rencanakan sebelumnya. Waktu mempertemukan kami dalam suasana yang biasa, namun siapa sangka dari pertemuan itu tumbuh rasa yang begitu berarti. Seiring berjalannya waktu, kebersamaan kami perlahan berubah menjadi kenyamanan, saling memahami, dan saling melengkapi satu sama lain.
+
+Hari demi hari kami lalui dengan berbagai cerita, tawa, dan pelajaran hidup. Dalam setiap langkah, kami belajar tentang arti kesabaran, keikhlasan, serta makna mencintai dengan tulus. Perjalanan ini tidak selalu mudah, namun dengan komunikasi dan doa, setiap perbedaan mampu kami hadapi bersama.
+
+Dengan restu orang tua dan keluarga tercinta, serta atas izin Allah SWT, kami memantapkan hati untuk melangkah ke jenjang yang lebih sakral. Ikatan suci pernikahan ini menjadi awal dari perjalanan baru kami, untuk saling menjaga, saling menguatkan, dan tumbuh bersama dalam suka maupun duka.
+
+Kami berharap, doa dan kehadiran Bapak/Ibu/Saudara/i menjadi saksi dan penyemangat bagi kami dalam memulai lembaran baru kehidupan. Semoga Allah SWT senantiasa memberkahi pernikahan ini, menjadikannya keluarga yang sakinah, mawaddah, dan warahmah. 🤍
+    </p>
+</section>
+
+
+<!-- ================= LOKASI ================= -->
+ <section class="location" id="location">
+    <h2>Lokasi Acara</h2>
+
+ <iframe
+    src="https://www.google.com/maps?q=Gedung+Serbaguna+Balai+Sudirman&output=embed"
+    width="100%"
+    height="350"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+</iframe>
+
+
+<!-- ================= RSVP ================= -->
+ <section class="rsvp" id="rsvp">
+    <h2>RSVP Kehadiran</h2>
+
+    <form onsubmit="addGuest(event)">
+    <input type="text" id="name" placeholder="Nama Lengkap" required>
+    <textarea id="message" placeholder="Ucapan & Doa" required></textarea>
+    <button type="submit">Kirim</button>
+</form>
+
+</section>
+
+<!-- ================= AMPLOP DIGITAL ================= -->
+<section class="gift" id="gift">
+    <h2>Amplop Digital ❤️</h2>
+    <p>Doa restu Anda adalah hadiah terindah bagi kami.</p>
+
+    <div class="gift-wrapper">
+
+        <!-- BANK -->
+        <div class="gift-box">
+            <p class="gift-title">Bank BRI</p>
+            <p class="gift-number">1234 5678 9012</p>
+            <p class="gift-name">sholeh </p>
+            <button onclick="copyText('123456789012')">Salin Nomor</button>
+        </div>
+ <!-- BANK -->
+        <div class="gift-box">
+            <p class="gift-title">Bank BCA</p>
+            <p class="gift-number">1234 5678 9012</p>
+            <p class="gift-name">Aisyah</p>
+            
+            <button onclick="copyText('123456789012')">Salin Nomor</button>
+        </div>
+        <!-- QRIS -->
+        <div class="gift-box">
+            <p class="gift-title">QRIS</p>
+            <img src="images.jpeg" alt="QRIS" class="qris-img">
+            <p class="gift-name">Scan untuk pembayaran</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ================= UCAPAN ================= -->
+<section class="wish">
+    <h2>Ucapan & Doa</h2>
+    <div id="guestList"></div>
+</section>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+/* ===== COUNTDOWN ===== */
+const weddingDate = new Date("2026-06-05 08:00:00").getTime();
+
+setInterval(() => {
+    const now = new Date().getTime();
+    const diff = weddingDate - now;
+
+    document.getElementById("days").innerHTML =
+        Math.max(0, Math.floor(diff / (1000 * 60 * 60 * 24)));
+    document.getElementById("hours").innerHTML =
+        Math.max(0, Math.floor((diff / (1000 * 60 * 60)) % 24));
+    document.getElementById("minutes").innerHTML =
+        Math.max(0, Math.floor((diff / (1000 * 60)) % 60));
+    document.getElementById("seconds").innerHTML =
+        Math.max(0, Math.floor((diff / 1000) % 60));
+}, 1000);
+
+/* ===== RSVP ===== */
+function addGuest(e) {
+    e.preventDefault();
+    const name = document.getElementById("name").value;
+    const msg = document.getElementById("message").value;
+
+    const div = document.createElement("div");
+    div.className = "comment";
+    div.innerHTML = `<b>${name}</b><p>${msg}</p>`;
+
+    document.getElementById("guestList").appendChild(div);
+    e.target.reset();
+}
+
+/* ===== MUSIK ===== */
+const music = document.getElementById("bgMusic");
+const openBtn = document.getElementById("openBtn");
+const cover = document.getElementById("cover");
+const musicBtn = document.getElementById("musicBtn");
+
+let isPlaying = false;
+
+// klik buka undangan → musik jalan (Chrome AMAN)
+openBtn.addEventListener("click", () => {
+    music.play();
+    isPlaying = true;
+    musicBtn.textContent = "🔊 Musik On";
+    cover.style.display = "none";
+});
+
+// tombol on/off musik
+musicBtn.addEventListener("click", () => {
+    if (isPlaying) {
+        music.pause();
+        musicBtn.textContent = "🔇 Musik Off";
+    } else {
+        music.play();
+        musicBtn.textContent = "🔊 Musik On";
+    }
+    isPlaying = !isPlaying;
+});
+
+/* ===== COPY AMPLOP ===== */
+function copyText(text) {
+    navigator.clipboard.writeText(text);
+    alert("Nomor berhasil disalin ❤️");
+}
+</script>
+
+</body>
+</html>
+

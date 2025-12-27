@@ -1,0 +1,225 @@
+/* =========================
+   MOBILE STYLE ONLY
+========================= */
+@media (max-width: 768px) {
+
+    body {
+        font-size: 14px;
+        background-attachment: scroll;
+    }
+
+    section {
+        padding: 80px 16px;
+    }
+
+    /* COVER */
+    #cover {
+        padding: 20px;
+    }
+
+    .cover-box {
+        padding: 35px 25px;
+        border-radius: 24px;
+    }
+
+    .cover-box h1 {
+        font-size: 26px;
+        line-height: 1.4;
+    }
+
+    #openBtn {
+        padding: 12px 26px;
+        font-size: 14px;
+    }
+
+    /* HERO */
+    .hero {
+        min-height: 100vh;
+        padding: 120px 16px 80px;
+        margin-top: 0;
+    }
+
+    .hero img {
+        width: 150px;
+        margin-bottom: 16px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 13px;
+        line-height: 1.7;
+        max-width: 320px;
+        margin: auto;
+    }
+@media (max-width: 768px) {
+
+    /* HERO FIX */
+    .hero {
+        min-height: 100vh;
+        padding-top: 70px; /* aman dari navbar */
+        margin-top: 0 !important;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        text-align: center;
+        position: relative;
+        z-index: 1;
+    }
+
+    .hero-img {
+        width: 85%;
+        max-width: 320px;
+        height: auto;
+        display: block;
+        margin: 0 auto 16px;
+        z-index: 2;
+    }
+@media (max-width: 768px) {
+    .hero {
+        padding-top: 70px;
+        min-height: 100vh;
+    }
+
+    .hero img {
+        width: 150px;
+    }
+}@media (max-width: 768px) {
+    .hero {
+        padding-top: 100px;
+    }
+
+    .hero img {
+        width: 150px;
+        margin-top: 40px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+}
+
+
+    /* NAVBAR */
+    .navbar {
+        height: 60px;
+        z-index: 9999;
+    }
+
+    body {
+        padding-top: 0;
+    }
+}
+
+    /* COUNTDOWN */
+    .countdown {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    .countdown div {
+        min-width: 70px;
+        padding: 12px 8px;
+        font-size: 13px;
+    }
+
+    /* STORY */
+    .story {
+        padding: 90px 16px;
+        margin-top: 0;
+        background-attachment: scroll;
+    }
+
+    .story p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+    @media (max-width: 768px) {
+    .story p {
+        font-size: 14px;
+        line-height: 1.8;
+        padding: 0 6px;
+    }
+
+    .story h2 {
+        font-size: 28px;
+    }
+}
+
+
+    /* LOCATION */
+    .location iframe {
+        height: 260px;
+        border-radius: 16px;
+    }
+
+    /* RSVP */
+    .rsvp form {
+        max-width: 100%;
+    }
+
+    input, textarea {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    button {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    /* AMPL0P */
+    .gift {
+        padding: 90px 16px;
+    }
+
+    .gift-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .gift-box {
+        width: 100%;
+        padding: 26px;
+    }
+
+    .gift-box img {
+        max-width: 100%;
+        border-radius: 14px;
+    }
+
+    /* UCAPAN */
+    #guestList {
+        margin-top: 10px;
+    }
+
+    #guestList .comment {
+        padding: 14px;
+        font-size: 13px;
+    }
+}
+@media (max-width: 768px) {
+
+    /* HILANGKAN JARAK KOSONG ATAS */
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    .hero {
+        padding-top: 0 !important;
+        margin-top: 0 !important;
+        min-height: 100vh;
+        justify-content: flex-start;
+    }
+
+    .hero img {
+        margin-top: 0;
+        padding-top: 0;
+        display: block;
+    }
+
+}
